@@ -69,10 +69,14 @@
 
       <h2>1. Information We Collect</h2>
       <p>
-        The App has no accounts and no sign-in. We do not collect your name, address, phone number, email address, or
-        payment card details. Your progress (collection, plays left, settings) is stored only on your device. The App
-        uses the third-party services listed below, which may collect device, usage, advertising, and purchase-related
-        information.
+        You can play without signing in. On first launch the App creates an anonymous account (a random identifier
+        with no personal details) so your progress can be backed up. If you choose to connect a Google account in
+        Settings, we receive the email address and account identifier of that Google account. We do not collect your
+        name, address, phone number, or payment card details. Your progress (collection, plays left, settings) is kept
+        on your device, and a copy is backed up to our cloud storage under your account. If you send feedback from
+        Settings, we receive the text you write together with basic context (app version, language, device model and
+        OS, screen size, and play counts). The App also uses the third-party services listed below, which may collect
+        device, usage, advertising, and purchase-related information.
       </p>
 
       <h2>2. Services Used by the App</h2>
@@ -81,6 +85,9 @@
         <tr><td>Google AdMob</td><td>Rewarded video ads you choose to watch to refill free plays</td><td>Advertising identifier, device and app interaction data, approximate location</td></tr>
         <tr><td>Google Analytics for Firebase</td><td>Usage analytics: launches, plays, prizes won, feature use</td><td>App instance identifier, device model and OS, in-app events, country</td></tr>
         <tr><td>Firebase Crashlytics</td><td>Crash reports, so we can find and fix crashes</td><td>Crash stack trace, device model and OS, app version, app instance identifier</td></tr>
+        <tr><td>Firebase Authentication</td><td>Anonymous account on first launch; optional Google sign-in so you can restore progress on a new phone</td><td>Anonymous user identifier; for Google sign-in, the email address and Google account identifier</td></tr>
+        <tr><td>Cloud Firestore (Firebase)</td><td>Backup copy of your game progress; feedback you choose to send</td><td>Game progress tied to your user identifier; feedback text and context (app version, language, device model and OS)</td></tr>
+        <tr><td>Studio app feed (app.koreanblog.xyz)</td><td>Shows one card for another app from the same developer</td><td>Standard web request data (IP address, user agent) received by the site host; no identifiers are sent</td></tr>
         <tr><td>Google Play Billing</td><td>One-time purchases that unlock additional claw machines</td><td>Purchase token and order identifier, product identifier</td></tr>
         <tr><td>Google User Messaging Platform</td><td>Asks for advertising consent where the law requires it (for example the EEA and the UK)</td><td>Your consent choices, device identifiers</td></tr>
       </table>
@@ -95,6 +102,8 @@
         <li>to measure app usage and general engagement so we can improve the game and its balance</li>
         <li>to diagnose and fix crashes</li>
         <li>to verify and restore in-app purchases</li>
+        <li>to back up your progress and restore it when you sign in on another phone</li>
+        <li>to read and respond to feedback you send</li>
         <li>to detect abuse of purchases, such as tampered or forged receipts</li>
       </ul>
 
@@ -123,11 +132,14 @@
 
       <h2 id="data-deletion">7. Data Retention and Deletion</h2>
       <p>
-        Your game data is stored only on your device and is removed when you delete the App or clear its data. We do
-        not keep a copy on any server. Analytics and crash data are kept by Google according to its retention
-        settings (analytics event data up to 14 months). To ask about or request deletion of data associated with your
-        app instance, email <a href="mailto:purplusnow@gmail.com">purplusnow@gmail.com</a>. Data held by third-party
-        providers is retained according to their own policies.
+        Your game data is kept on your device and is removed when you delete the App or clear its data. A backup copy of
+        your progress is stored in Cloud Firestore under your account so it can be restored. If you connected a Google
+        account, you can delete that account and its cloud backup at any time in the App under
+        <strong>Settings &rarr; Account &rarr; Delete account</strong>; this removes the cloud backup and the account
+        immediately (progress on your phone stays). For an anonymous account, or to ask for deletion of feedback you
+        sent, email <a href="mailto:purplusnow@gmail.com">purplusnow@gmail.com</a> and we will delete it. Analytics and
+        crash data are kept by Google according to its retention settings (analytics event data up to 14 months). Data
+        held by third-party providers is retained according to their own policies.
       </p>
 
       <h2>8. Children&rsquo;s Privacy</h2>
