@@ -47,24 +47,25 @@
   <main class="wrap">
     <section class="card">
       <h1>Privacy Policy</h1>
-      <p class="meta">Last updated: October 15, 2026</p>
+      <p class="meta">Last updated: December 18, 2026</p>
 
       <h2>Who this policy covers</h2>
       <p>
         This Privacy Policy applies to the single mobile game identified below (the &ldquo;App&rdquo;), published by
         <strong>Purplusnow</strong> (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;), the developer listed on the
-        App&rsquo;s Google Play store listing.
+        App&rsquo;s Google Play and App Store listings.
       </p>
       <table>
         <tr><th>App name (English)</th><td>Crown &amp; Coin: Idle Estate</td></tr>
         <tr><th>App name (Korean)</th><td>영지 키우기: 왕관과 금화 방치 타이쿤</td></tr>
-        <tr><th>Package name</th><td><code>com.purplusnow.crowncoin</code></td></tr>
+        <tr><th>Package name (Android)</th><td><code>com.purplusnow.crowncoin</code></td></tr>
+        <tr><th>Bundle ID (iOS)</th><td><code>com.purplusnow.crowncoin</code></td></tr>
         <tr><th>Developer</th><td>Purplusnow</td></tr>
         <tr><th>Contact email</th><td><a href="mailto:purplusnow@gmail.com">purplusnow@gmail.com</a></td></tr>
         <tr><th>Developer website</th><td><a href="https://app.koreanblog.xyz/">https://app.koreanblog.xyz/</a></td></tr>
       </table>
       <p>
-        These details match the information published on the App&rsquo;s Google Play store listing. This policy covers
+        These details match the information published on the App&rsquo;s store listings. This policy covers
         only the App named above and no other product.
       </p>
 
@@ -75,7 +76,8 @@
         which may collect device, usage, advertising, and purchase-related information.
       </p>
       <p>
-        If you choose to link a Google account for cloud save, we also process the identifiers described in section 4.
+        If you choose to link a Google account or sign in with Apple for cloud save, we also process the identifiers
+        described in section 4.
         Linking is optional and the App is fully playable without it.
       </p>
 
@@ -93,9 +95,9 @@
           <td>App instance identifier, device model and OS, in-app events, country</td>
         </tr>
         <tr>
-          <td>Google Play Billing</td>
+          <td>Google Play Billing (Android)<br>App Store In-App Purchase (iOS)</td>
           <td>In-app purchases of in-game gem packs</td>
-          <td>Purchase token and order identifier, product identifier</td>
+          <td>Purchase token or transaction identifier, order identifier, product identifier</td>
         </tr>
         <tr>
           <td>Firebase Authentication<br>and Cloud Firestore</td>
@@ -106,6 +108,11 @@
           <td>Google Sign-In</td>
           <td>Optional: links your cloud save to your Google account</td>
           <td>Google account identifier and sign-in token</td>
+        </tr>
+        <tr>
+          <td>Sign in with Apple (iOS)</td>
+          <td>Optional: links your cloud save to your Apple Account</td>
+          <td>Apple account identifier, sign-in token, and the email address Apple shares (which may be a private relay address)</td>
         </tr>
       </table>
       <p>
@@ -122,7 +129,7 @@
         <li>to detect abuse of purchases, such as tampered or forged receipts</li>
       </ul>
 
-      <h2>4. Cloud Save and Google Sign-In</h2>
+      <h2>4. Cloud Save and Account Sign-In</h2>
       <p>
         Your save file is stored on your device. The App can additionally upload a backup copy to Cloud Firestore so
         that your progress can be restored after a reinstall or on a new device. Access is restricted so that an
@@ -133,6 +140,11 @@
         Google, the save is linked to your Google account identifier so it can be restored on another device. We
         receive an account identifier and sign-in token from Google. We do not receive your Google password.
       </p>
+      <p>
+        On iOS you can instead use Sign in with Apple. We then receive an account identifier and sign-in token from
+        Apple, and the email address Apple chooses to share (you can hide your address, in which case Apple provides a
+        private relay address). We do not receive your Apple Account password.
+      </p>
 
       <h2>5. Advertising</h2>
       <p>
@@ -140,10 +152,17 @@
         device identifiers, approximate location, and app interaction data in accordance with Google&rsquo;s policies.
         You can reset or limit your advertising identifier in your device settings.
       </p>
+      <p>
+        On iOS, the App asks for your permission through Apple&rsquo;s App Tracking Transparency prompt before the
+        device&rsquo;s advertising identifier (IDFA) may be used for advertising. If you choose &ldquo;Ask App Not to
+        Track&rdquo;, the IDFA is not used. You can change this at any time in Settings &rsaquo; Privacy &amp; Security
+        &rsaquo; Tracking. In the European Economic Area, the United Kingdom and Switzerland, the App also asks for
+        your consent through Google&rsquo;s consent form, which you can reopen from the App&rsquo;s settings.
+      </p>
 
       <h2>6. In-App Purchases</h2>
       <p>
-        The App offers in-app purchases of in-game gems. Payment is processed by Google Play Billing. We never receive
+        The App offers in-app purchases of in-game gems. Payment is processed by Google Play Billing on Android and by Apple through the App Store on iOS. We never receive
         or store your payment card details. We store the resulting entitlement on your device and verify the purchase
         receipt to prevent fraudulent purchases.
       </p>
@@ -162,6 +181,11 @@
         any address together with enough detail to identify the save. Data held by third-party providers is retained
         according to their own policies.
       </p>
+      <p>
+        On iOS you can also delete your account directly in the App: <strong>Settings &rsaquo; Delete account</strong>.
+        This deletes your cloud account and its cloud save backup immediately and resets the game progress on the
+        device. It cannot be undone.
+      </p>
 
       <h2>9. Children&rsquo;s Privacy</h2>
       <p>
@@ -174,7 +198,8 @@
         <li>You can play without signing in, and without watching any ad.</li>
         <li>You can reset or limit your advertising identifier in your device settings.</li>
         <li>You can remove the App from your device at any time.</li>
-        <li>You can request deletion of your cloud save as described in section 8.</li>
+        <li>You can request deletion of your cloud save as described in section 8, or on iOS delete your account in the App.</li>
+        <li>On iOS, you can allow or refuse tracking in the App Tracking Transparency prompt and change it later in Settings.</li>
       </ul>
 
       <h2>11. Third-Party Policies</h2>
@@ -182,6 +207,7 @@
         <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
         <li><a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a></li>
         <li><a href="https://support.google.com/admob/answer/6128543">How Google uses data from AdMob</a></li>
+        <li><a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></li>
       </ul>
 
       <h2>12. Changes to This Policy</h2>
